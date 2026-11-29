@@ -8,6 +8,22 @@ const playersData = [
         sekolah: "SDN Semplak 2 Bogor",
         foto : "../img/melvi.jpg"
     },
+    {
+        nama: "Kenzie Syadad Fauzi",
+        panggilan: "kenzie",
+        ttl: "Bogor, 03 April 2019",
+        nisn: "-",
+        sekolah: "SDN Cibadak",
+        foto : "../img/profil.jpg"
+    },
+    {
+        nama: "Muhammad Fatir Apriansyah",
+        panggilan: "fatir",
+        ttl: "Bogor, 10 April 2020",
+        nisn: "3208390217",
+        sekolah: "SDN Cibadak",
+        foto : "../img/FatirApriansyah.jpg"
+    },
 ];
 
 const cardContainer = document.getElementById('cardContainer');

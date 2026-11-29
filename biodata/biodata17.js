@@ -55,6 +55,30 @@ const playersData = [
         nisn: "3172072387",
         sekolah: "MI Yatashi",
         foto : "../img/alif.jpg"
+    },
+    {
+        nama: "Attala Raffa Ichsan",
+        panggilan: "attala",
+        ttl: "Bitung, 18 Agustus 2017",
+        nisn: "3175263526",
+        sekolah: "MI Yatashi",
+        foto : "../img/attala2017.jpg"
+    },
+    {
+        nama: "Abduh Rajendra Tsaqif Maulana",
+        panggilan: "rajendra",
+        ttl: "Bogor, 12 Februari 2017",
+        nisn: "3167773276",
+        sekolah: "MI Al-Hidayah",
+        foto : "../img/rajendra.jpg"
+    },
+    {
+        nama: "Naufal Putra Gunawan",
+        panggilan: "naufal",
+        ttl: "Bogor, 13 Juli 2017",
+        nisn: "3171793666",
+        sekolah: "-",
+        foto : "../img/naufal.jpg"
     }
 ];
 

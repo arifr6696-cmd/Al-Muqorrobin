@@ -23,6 +23,14 @@ const playersData = [
         nisn: "3186581279",
         sekolah: "MI Hibrul Ulama",
         foto : "../img/zaydan.jpg"
+    },
+    {
+        nama: "Fawas Ramadan Firmansya",
+        panggilan: "Fawas",
+        ttl: "Bogor, 29 Mei 2018",
+        nisn: "3185764880",
+        sekolah: "-",
+        foto : "../img/fawas.jpg"
     }
 ];
 
